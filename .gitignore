@@ -1,0 +1,10 @@
+node_modules/
+.env
+server/.env
+server/dist/
+ai-services/venv/
+ai-services/pycache/
+*.pyc
+mobile/.expo/
+mobile/dist/
+.DS_Store
