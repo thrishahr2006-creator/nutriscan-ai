@@ -37,7 +37,7 @@ export function AccountScreen({ user, onLoggedOut }: AccountScreenProps) {
     };
 
     if (Platform.OS === "web") {
-      if (window.confirm("Log out of NutriDecode?")) {
+      if (window.confirm("Log out of NutriScan AI?")) {
         await runLogout();
       }
     } else {

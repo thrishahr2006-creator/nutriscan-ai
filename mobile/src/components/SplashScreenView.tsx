@@ -9,7 +9,7 @@ export function SplashScreenView() {
         style={styles.logo}
         resizeMode="contain"
       />
-      <Text style={styles.title}>NutriDecode</Text>
+      <Text style={styles.title}>NutriScan AI</Text>
       <Text style={styles.subtitle}>AI Food Label & Drug–Food Safety</Text>
       <ActivityIndicator size="large" color="#6ee7b7" style={styles.spinner} />
     </View>

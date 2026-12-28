@@ -1,5 +1,5 @@
 {
-  "name": "nutridecode-rn",
+  "name": "nutriscan-ai-rn",
   "version": "2.0.0",
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
@@ -10,14 +10,15 @@
   },
   "dependencies": {
     "@expo/metro-runtime": "~4.0.1",
-    "@expo/vector-icons": "^14.0.4",
+    "@expo/vector-icons": "~14.0.4",
     "@react-native-async-storage/async-storage": "1.23.1",
     "expo": "~52.0.0",
+    "expo-font": "~13.0.4",
     "expo-image-picker": "~16.0.6",
     "expo-status-bar": "~2.0.1",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "react-native": "0.76.6",
+    "react-native": "0.76.9",
     "react-native-web": "~0.19.13"
   },
   "devDependencies": {

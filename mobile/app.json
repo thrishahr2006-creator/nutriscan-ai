@@ -1,10 +1,14 @@
 {
   "expo": {
-    "name": "NutriDecode",
-    "slug": "nutridecode",
+    "name": "NutriScan AI",
+    "slug": "nutriscan-ai",
     "version": "2.0.0",
     "orientation": "portrait",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
@@ -16,12 +20,16 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.nutridecode.app",
+      "package": "com.nutriscan.ai",
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#059669"
       },
-      "permissions": ["CAMERA", "READ_MEDIA_IMAGES"]
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "bundler": "metro"
@@ -30,10 +38,16 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Allow NutriDecode to access your photos to scan food ingredient labels.",
-          "cameraPermission": "Allow NutriDecode to use your camera to photograph food ingredient labels."
+          "photosPermission": "Allow NutriScan AI to access your photos to scan food ingredient labels.",
+          "cameraPermission": "Allow NutriScan AI to use your camera to photograph food ingredient labels."
         }
-      ]
-    ]
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cb6591b3-3fd6-48f6-97ab-f5192e760305"
+      }
+    }
   }
 }

@@ -80,7 +80,7 @@ export function AuthScreen({ onAuthenticated }: AuthScreenProps) {
             style={styles.logoImage}
             resizeMode="contain"
           />
-          <Text style={styles.appTitle}>NutriDecode</Text>
+          <Text style={styles.appTitle}>NutriScan AI</Text>
           <Text style={styles.appSub}>AI Food Label, Allergen & Drug–Food Checker</Text>
         </View>
 
@@ -211,10 +211,6 @@ export function AuthScreen({ onAuthenticated }: AuthScreenProps) {
             )}
           </TouchableOpacity>
         </View>
-
-        <Text style={styles.disclaimer}>
-          Informational food-label helper only. Not medical advice or a substitute for clinical guidance.
-        </Text>
       </ScrollView>
     </KeyboardAvoidingView>
   );
